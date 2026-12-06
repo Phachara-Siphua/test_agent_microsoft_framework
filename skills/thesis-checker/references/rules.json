@@ -1,0 +1,6 @@
+{
+  "page": { "paper": "A4" },
+  "margins_cm": { "left": 3.81, "right": 2.54, "top": 3.81, "bottom": 2.54, "tolerance": 0.15 },
+  "font": { "name": "TH Sarabun New", "body_size_pt": 16 },
+  "required_headings": ["บทที่ 1", "บทที่ 2", "บทที่ 3", "บทที่ 4", "บทที่ 5", "บรรณานุกรม"]
+}

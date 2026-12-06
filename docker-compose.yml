@@ -1,0 +1,11 @@
+services:
+  thesis-agent:
+    build: .
+    image: thesis-agent
+    ports:
+      - "8000:8000"
+    env_file: .env
+    volumes:
+      - ./data:/data
+      - ./output:/output
+    restart: unless-stopped

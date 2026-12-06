@@ -1,0 +1,4 @@
+agent-framework
+agent-framework-ollama
+python-docx
+pymupdf

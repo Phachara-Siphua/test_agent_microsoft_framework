@@ -1,0 +1,17 @@
+# ความลับ — ห้ามขึ้น git
+.env
+
+# ไฟล์เล่มที่อัปโหลดและผลลัพธ์ (อาจมีข้อมูลส่วนตัว/เล่มที่ยังไม่เผยแพร่)
+data/*
+output/*
+!data/.gitkeep
+!output/.gitkeep
+
+# ฟอนต์ (ตรวจสอบลิขสิทธิ์ก่อนเผยแพร่)
+fonts/*.ttf
+fonts/*.otf
+
+__pycache__/
+*.pyc
+.venv/
+Modelfile
